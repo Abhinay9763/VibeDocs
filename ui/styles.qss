@@ -1,0 +1,158 @@
+/* ═══════════════════════════════════════════════════════
+   VibeDocs — Pure Black & White Minimalist Theme
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Global ─────────────────────────────────────────── */
+QWidget {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Segoe UI", "SF Pro Display", Arial, sans-serif;
+    font-size: 14px;
+}
+
+QMainWindow {
+    background-color: #000000;
+}
+
+/* ── Scroll Area ─────────────────────────────────────── */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    background: #000000;
+    width: 8px;
+    border-radius: 0px;
+    margin: 0;
+}
+QScrollBar::handle:vertical {
+    background: #333333;
+    border-radius: 0px;
+    min-height: 30px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #666666;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* ── Labels ──────────────────────────────────────────── */
+QLabel {
+    background: transparent;
+    color: #ffffff;
+}
+
+QLabel#titleLabel {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+QLabel#subtitleLabel {
+    font-size: 13px;
+    color: #888888;
+    letter-spacing: 0.5px;
+}
+
+QLabel#stepLabel {
+    font-size: 11px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+QLabel#sectionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #cccccc;
+    margin-bottom: 6px;
+}
+
+QLabel#statusLabel {
+    font-size: 13px;
+    color: #888888;
+    qproperty-alignment: AlignCenter;
+}
+
+/* ── Card Frames ─────────────────────────────────────── */
+QFrame#card {
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 0px;
+    padding: 4px;
+}
+
+/* ── Line Edit ───────────────────────────────────────── */
+QLineEdit {
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 0px;
+    padding: 10px 14px;
+    color: #ffffff;
+    font-size: 14px;
+    selection-background-color: #ffffff;
+    selection-color: #000000;
+}
+QLineEdit:focus {
+    border-color: #ffffff;
+    background-color: #0a0a0a;
+}
+QLineEdit::placeholder {
+    color: #555555;
+}
+
+/* ── Text Edit ───────────────────────────────────────── */
+QTextEdit {
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 0px;
+    padding: 10px 14px;
+    color: #ffffff;
+    font-size: 14px;
+    selection-background-color: #ffffff;
+    selection-color: #000000;
+    line-height: 1.6;
+}
+QTextEdit:focus {
+    border-color: #ffffff;
+    background-color: #0a0a0a;
+}
+
+/* ── Primary Button ──────────────────────────────────── */
+QPushButton#primaryBtn {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+    padding: 13px 32px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+QPushButton#primaryBtn:hover {
+    background: #cccccc;
+    border-color: #cccccc;
+}
+QPushButton#primaryBtn:pressed {
+    background: #999999;
+    border-color: #999999;
+}
+QPushButton#primaryBtn:disabled {
+    background: #111111;
+    color: #555555;
+    border-color: #333333;
+}
+
+/* ── Separator ───────────────────────────────────────── */
+QFrame[frameShape="4"],
+QFrame[frameShape="5"] {
+    color: #333333;
+    border: none;
+    background-color: #333333;
+    max-height: 1px;
+}
